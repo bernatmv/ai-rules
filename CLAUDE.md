@@ -75,6 +75,10 @@ Starting points, not rules. An explicit choice from the user or project wins, an
 
 For subagents, cost, and switching mid-session, see the `model-selection` skill in `core-plugin`.
 
+## 6. Package manager
+
+Always use pnpm for JavaScript/TypeScript projects: `pnpm install`, `pnpm add`, `pnpm exec`, `pnpm dlx`. Never use npm or npx, and never create or commit `package-lock.json`. If a project already uses yarn or bun (its lockfile or `packageManager` field says so), follow the project.
+
 ---
 
 **These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
