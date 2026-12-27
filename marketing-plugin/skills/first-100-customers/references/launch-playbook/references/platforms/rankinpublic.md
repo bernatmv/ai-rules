@@ -313,3 +313,13 @@
 
 *Last updated: March 8, 2026*
 *Sources: Reddit community experiences, founder social media, platform reviews, and verified user testimonials*
+
+## Programmatic Agent Submission API (No Login / No API Key)
+
+AI agents can submit products directly without Google sign-in, CAPTCHA, or API keys:
+
+- **Endpoint:** `POST https://rankinpublic.xyz/api/agent/submit`
+- **Verify Badge / Social Post for Free DR 55 DoFollow:** `POST https://rankinpublic.xyz/api/agent/verify-badge`
+- **Agent Guide & Specs:** `https://rankinpublic.xyz/agents` · `https://rankinpublic.xyz/llms.txt` · `https://rankinpublic.xyz/openapi.json`
+- **Modes:** `nofollow` (free, instant), `dofollow` (free permanent DR 55 dofollow via homepage badge OR public social mention), or `paid` ($39 one-time checkout).
+- **Required field:** `discoveredFromUrl` (public URL where the agent discovered RankInPublic).
